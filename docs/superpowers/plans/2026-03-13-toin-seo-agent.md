@@ -33,7 +33,7 @@
 
 ```env
 # OpenRouter / DeepSeek
-OPENROUTER_API_KEY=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
+OPENROUTER_API_KEY=<OPENROUTER_API_KEY>
 OPENROUTER_MODEL=deepseek/deepseek-chat-v3-2
 
 # Google Search Console OAuth (client_id/secret set manually; tokens managed by DB)
@@ -45,7 +45,7 @@ GSC_ALLOWED_SITES=https://criatoin.com.br
 PAGESPEED_API_KEY=
 
 # Supabase
-SUPABASE_ACCESS_TOKEN=sbp_641c53636e0205d193668689a721766e6b7f2f2e
+SUPABASE_ACCESS_TOKEN=<SUPABASE_ACCESS_TOKEN>
 SUPABASE_ORG_ID=tdvhkxuyjupkkeyyeuse
 SUPABASE_URL=
 SUPABASE_SERVICE_ROLE_KEY=
@@ -54,7 +54,7 @@ SUPABASE_PROJECT_ID=
 
 # Coolify
 COOLIFY_BASE_URL=https://serv2.criatoin.com.br
-COOLIFY_API_KEY=4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2
+COOLIFY_API_KEY=<COOLIFY_API_KEY>
 
 # GitHub
 GITHUB_TOKEN=

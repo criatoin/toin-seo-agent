@@ -552,14 +552,14 @@ git push origin main
 - [ ] **Deploy backend (aguardar finalizar antes do frontend):**
 ```bash
 curl -s -X GET "https://serv2.criatoin.com.br/api/v1/deploy?uuid=joogkws88c0cw0ck08g0oc44&force=false" \
-  -H "Authorization: Bearer 4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2"
+  -H "Authorization: Bearer <COOLIFY_API_KEY>"
 # Aguardar status: finished antes de continuar
 ```
 
 - [ ] **Deploy frontend (após backend):**
 ```bash
 curl -s -X GET "https://serv2.criatoin.com.br/api/v1/deploy?uuid=m8sc84okgogo4s4w4g0wckwc&force=false" \
-  -H "Authorization: Bearer 4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2"
+  -H "Authorization: Bearer <COOLIFY_API_KEY>"
 ```
 
 - [ ] **Verificar em https://seo.criatoin.com.br → qualquer página → seção Schema Estruturado**
@@ -885,7 +885,7 @@ git push origin main
 - [ ] **Deploy backend:**
 ```bash
 curl -s -X GET "https://serv2.criatoin.com.br/api/v1/deploy?uuid=joogkws88c0cw0ck08g0oc44&force=false" \
-  -H "Authorization: Bearer 4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2"
+  -H "Authorization: Bearer <COOLIFY_API_KEY>"
 # Aguardar status: finished
 ```
 
@@ -1161,7 +1161,7 @@ Os cron jobs precisam ser reordenados: `sync-gsc` **antes** de `weekly-monitor`.
 - [ ] **Verificar UUIDs dos scheduled tasks:**
 ```bash
 curl -s "https://serv2.criatoin.com.br/api/v1/scheduled-tasks" \
-  -H "Authorization: Bearer 4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2" \
+  -H "Authorization: Bearer <COOLIFY_API_KEY>" \
   | python3 -c "import sys,json; [print(t['uuid'], t['name'], t.get('frequency','')) for t in json.load(sys.stdin)]"
 ```
 
@@ -1169,7 +1169,7 @@ curl -s "https://serv2.criatoin.com.br/api/v1/scheduled-tasks" \
 ```bash
 # Substituir <uuid-sync-gsc> pelo UUID correto do comando acima
 curl -s -X PATCH "https://serv2.criatoin.com.br/api/v1/scheduled-tasks/<uuid-sync-gsc>" \
-  -H "Authorization: Bearer 4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2" \
+  -H "Authorization: Bearer <COOLIFY_API_KEY>" \
   -H "Content-Type: application/json" \
   -d '{"frequency": "0 11 * * 1"}'
 ```
@@ -1178,7 +1178,7 @@ curl -s -X PATCH "https://serv2.criatoin.com.br/api/v1/scheduled-tasks/<uuid-syn
 ```bash
 # Substituir <uuid-weekly-monitor> pelo UUID correto
 curl -s -X PATCH "https://serv2.criatoin.com.br/api/v1/scheduled-tasks/<uuid-weekly-monitor>" \
-  -H "Authorization: Bearer 4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2" \
+  -H "Authorization: Bearer <COOLIFY_API_KEY>" \
   -H "Content-Type: application/json" \
   -d '{"frequency": "0 12 * * 1"}'
 ```
@@ -1195,7 +1195,7 @@ git push origin main
 - [ ] **Deploy backend:**
 ```bash
 curl -s -X GET "https://serv2.criatoin.com.br/api/v1/deploy?uuid=joogkws88c0cw0ck08g0oc44&force=false" \
-  -H "Authorization: Bearer 4|KhjNZW4NJw39fm8eBKAeK21WMFGTnx4w92JsTunde8590ac2"
+  -H "Authorization: Bearer <COOLIFY_API_KEY>"
 # Aguardar status: finished
 ```
 
